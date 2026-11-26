@@ -2752,6 +2752,7 @@ section,
 .pub-badge.journal { background: #15a04a; }
 .pub-badge.domestic { background: #d97706; }
 .pub-badge.patent { background: #7a3ff2; }
+.pub-badge.preprint { background: #e0457b; }
 .pub-title {
   font-size: 19px;
   font-weight: 700;
